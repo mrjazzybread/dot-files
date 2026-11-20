@@ -28,12 +28,13 @@
 			      multiple-cursors navigel
 			      nerd-icons-corfu nov ocamlformat
 			      opam-switch-mode orderless org-alert
-			      org-fragtog org-roam-ui ox-gfm pcache
-			      pinentry proof-general rustic
+			      org-fragtog org-roam-ui org-social
+			      org-timegrid ox-gfm pcache pinentry
+			      proof-general rustic
 			      shr-tag-pre-highlight shrface smex
-			      trashed tuareg vertico-posframe volume
-			      wallabag writeroom-mode xdg-launcher
-			      yaml yaml-mode))
+			      trashed tuareg vertico-posframe wallabag
+			      writeroom-mode xdg-launcher yaml
+			      yaml-mode))
  '(package-vc-selected-packages
    '((tuareg :url "https://github.com/mrjazzybread/tuareg")
      (xdg-launcher :url "https://github.com/emacs-exwm/xdg-launcher")
