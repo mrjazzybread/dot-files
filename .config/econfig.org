@@ -1156,96 +1156,20 @@ we can go to candidates in lines previous to the one we started in.
   (global-set-key (kbd "C-s") #'consult-line)
 #+end_src
 
-* ~Eshell~
+* ~Ghostel~
 
 #+begin_src emacs-lisp
-  (use-package eshell)
+  (use-package ghostel)
 #+end_src
-
-Fish like suggestions for ~eshell~
+Keybinding for clearing the terminal.
 #+begin_src emacs-lisp
-  (use-package capf-autosuggest)
-  (add-hook 'eshell-mode-hook #'capf-autosuggest-mode)
+  (keymap-set ghostel-semi-char-mode-map "C-l" #'ghostel-clear-scrollback)
 #+end_src
-
-Increase the history size.  This is helpful when using ~capf-autosuggest~
-since that package checks the history for completion candidates.
+Adds the current directory to the title of the terminal.
 #+begin_src emacs-lisp
-  (setq eshell-history-size 50000)
+  (setq ghostel-set-title-function
+        (lambda (title) (concat "*eat* " default-directory)))
 #+end_src
-Pretty ~eshell~ prompt
-#+begin_src emacs-lisp
-  (load-file "/home/tiago/.config/prompt.el")
-  (setq eshell-prompt-function #'epe-theme-dakrone)
-#+end_src
-Function for clearing the shell
-#+begin_src emacs-lisp
-  (defun eshell-clear ()
-    (interactive)
-    "Clear the eshell buffer."
-    (let ((inhibit-read-only t))
-      (erase-buffer)
-      (eshell-send-input)
-      (beginning-of-buffer)
-      (kill-line)
-      (end-of-buffer)
-      ))
-#+end_src
-Always spawns eshell on a new terminal
-#+begin_src emacs-lisp
-  (defun multi-eshell ()
-    (interactive)
-    (let ((b (current-buffer)))
-    (when (seq-find
-           (lambda (val)
-             (equal "*eshell*" (buffer-name val)))
-           (buffer-list))
-      (switch-to-buffer "*eshell*")
-      (rename-uniquely))
-    (switch-to-buffer b)
-    (eshell)))
-#+end_src
-Delete duplicates in the ~eshell~ history
-#+begin_src emacs-lisp
-  (setq eshell-hist-ignoredups t)
-#+end_src
-Augments ~eshell~'s completion framework so that it behaves more like
-fish (e.g. "pacman -S ..." completes the name of the package)
-#+begin_src emacs-lisp
-  (use-package fish-completion)
-  (global-fish-completion-mode 1)
-#+end_src
-I never know man
-#+begin_src emacs-lisp
-  (setq eshell-cmpl-dir-ignore "\\`\\(CVS\\)/\\'")
-#+end_src
-Add rust packages to path
-#+begin_src emacs-lisp
-  (add-to-list 'exec-path "~/.cargo/bin")
-#+end_src
-Buffer name matches eshell directory
-#+begin_src emacs-lisp
-  (defun sync-dir-in-buffer-name ()
-    (rename-buffer (concat "*eshell* " default-directory) t))
-
-  (add-hook 'eshell-mode-hook #'sync-dir-in-buffer-name)
-  (add-hook 'eshell-directory-change-hook #'sync-dir-in-buffer-name)
-#+end_src
-No message when starting ~eshell~
-#+begin_src emacs-lisp
-  (setq eshell-banner-message "")
-#+end_src
-Keybinding to clear the shell
-#+begin_src emacs-lisp
-  (keymap-set eshell-mode-map "C-l" #'eshell-clear)
-#+end_src
-We use eat to run any commands that require visuals
-#+begin_src emacs-lisp
-  (use-package eat)
-  (setq eat-kill-buffer-on-exit t)
-  (add-hook 'eshell-mode-hook #'eat-eshell-mode)
-#+end_src
-
 * Typst
 
 #+begin_src emacs-lisp
