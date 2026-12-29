@@ -3,8 +3,10 @@
   "display": {
     "separator": " :: "
   },
-  "logo" : {
-    "color": { "1" : "magenta", "2" : "magenta", "3" : "magenta" },
+  "logo": {
+    "type": "file",
+    "source": "~/.config/lain.txt",
+    "color": { "1": "magenta", "2" : "magenta" }
   },
   "modules": [
     { "type" : "break" },
