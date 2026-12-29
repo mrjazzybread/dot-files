@@ -912,7 +912,7 @@ Opens the current file in ~zathura~ and kills the Doc View buffer.
 #+end_src
 When we open a PDF in Emacs, open it in ~zathura~ instead.
 #+begin_src emacs-lisp
-  (add-hook 'doc-view-mode-hook #'zathura)
+  ;; (add-hook 'doc-view-mode-hook #'zathura)
 #+end_src
 Function to run a latex process in the background.
 #+begin_src emacs-lisp
@@ -921,6 +921,13 @@ Function to run a latex process in the background.
     (async-shell-command
      "latexmk -pdf  -pdflatex='pdflatex -interaction=nonstopmode' -pvc --synctex=1 -use-make main.tex"
      "LaTeX"))
+#+end_src
+
+#+begin_src emacs-lisp
+  (use-package pdf-tools
+    :vc (:url "https://github.com/alberti42/fork-pdf-tools" :branch "master"
+  	    :lisp-dir "lisp" :rev :newest))
+  (pdf-tools-install)
 #+end_src
 
 * Proof General
