@@ -1,4 +1,4 @@
-personal_ws-1.1 en 159 
+personal_ws-1.1 en 174 
 ADT
 ADTs
 AST
@@ -14,9 +14,11 @@ Cameleer
 Cardinality
 Changelog
 Charguéraud
+Charizard
 Chirica
 Clément
 CompCert
+Coumo
 Creusot
 Dafny
 Dhruv
@@ -33,12 +35,15 @@ Functorialtiy
 Functors
 GC
 GPG
+Gainsbourg
 Gaye
 GospelSL
+Hamas
 Hoare
 IDF
 Inria
 JFLA
+Kirks
 LSP
 LaTeX
 Lauryn
@@ -47,6 +52,7 @@ MPD
 MPRI
 Magit
 Makawana
+Mamdani
 Minibuffer
 Mário
 OCaml
@@ -59,17 +65,23 @@ Pulte
 RAC
 README
 READMEs
+RSS
 Rocq
 SILKSONG
 SMT
 Sewell
+Silksong
 Soares
 Spacemacs
+Starmer
 Tiago
+Tomorrow's
+Tumblr
 Typst
 VCs
 Vertico
 Vladys
+WWE
 Wayland
 WhyML
 Zathura
@@ -99,6 +111,7 @@ desugars
 dialogs
 disjointness
 duplicable
+encampets
 encodable
 enum
 expressivity
@@ -114,9 +127,11 @@ instantiation
 instantiations
 invariants
 journaled
+kirked
 logics
 lol
 lookups
+memoization
 minibuffer
 monomorphic
 multibarrel
