@@ -17,11 +17,12 @@
 			      capf-autosuggest consult corfu csv-mode
 			      desktop-environment dired-subtree
 			      doom-modeline doom-themes dune
-			      dwim-shell-command eat elcord eldoc-box
-			      elfeed emms emms-player-simple-mpv
+			      dwim-shell-command elcord eldoc-box emms
+			      emms-player-simple-mpv
 			      exec-path-from-shell exwm-firefox-core
 			      exwm-mff eyebrowse fish-completion flash
-			      flyspell-correct git-auto-commit-mode
+			      flyspell-correct ghostel
+			      git-auto-commit-mode
 			      gnu-elpa-keyring-update goto-chg logito
 			      lua-mode magit marginalia marshal
 			      math-symbol-lists mu4e mu4e-alert
@@ -29,14 +30,16 @@
 			      nerd-icons-corfu nov ocamlformat
 			      opam-switch-mode orderless org-alert
 			      org-fragtog org-roam-ui org-social
-			      org-timegrid ox-gfm pcache pinentry
-			      proof-general rustic
+			      org-timegrid ox-gfm pcache pdf-tools
+			      pinentry proof-general rustic
 			      shr-tag-pre-highlight shrface smex
 			      trashed tuareg vertico-posframe wallabag
 			      writeroom-mode xdg-launcher yaml
 			      yaml-mode))
  '(package-vc-selected-packages
-   '((tuareg :url "https://github.com/mrjazzybread/tuareg")
+   '((vellumory :url "https://github.com/cypl0x/vellumory" :lisp-dir
+		"lisp")
+     (tuareg :url "https://github.com/mrjazzybread/tuareg")
      (xdg-launcher :url "https://github.com/emacs-exwm/xdg-launcher")
      (xdg-launche :url "https://github.com/emacs-exwm/xdg-launcher")))
  '(safe-local-variable-values '((org-export-buffer . beamer) (org-export-buffer . t))))
