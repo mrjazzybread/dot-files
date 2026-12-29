@@ -63,7 +63,6 @@ Pretty mode line
 
   (doom-modeline-def-segment emms-info
     "Metadata regarding the current file, such as dimensions for images."
-    ;; TODO: Include other information
       (format "%s %s %s"
   	    (if emms-player-paused-p "" "")
   	    (emms-track-get (emms-playlist-current-selected-track)
