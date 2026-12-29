@@ -87,12 +87,11 @@ Cute icon for notifications
   (setq alert-default-icon "/home/tiago/.dot-files/doom-cute.png")
 #+end_src
 
-* ~utf-8~
+* Conveniences
+Use UTF-8 everywhere
 #+begin_src emacs-lisp
   (set-locale-environment "UTF-8")
 #+end_src
-
-* Conveniences
 Don't use ui dialogs
 #+begin_src emacs-lisp
   (setq use-dialog-box nil)
