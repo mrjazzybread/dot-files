@@ -32,6 +32,7 @@ GNU keys to enable downloading packages
 Define font style and height
 #+begin_src emacs-lisp
   (modify-all-frames-parameters '((font . "Roboto Mono 22")))
+  (set-face-attribute 'italic nil :font "Roboto Mono" :slant 'italic)
   (modify-all-frames-parameters '((background-color . "#34293E")))
 #+end_src
 Set theme (currently Shades of Purple).
