@@ -507,6 +507,17 @@ another window in the same frame, it selects that buffer by default
 #+begin_src emacs-lisp
   (setq dired-dwim-target t)
 #+end_src
+
+Use Dired as default file manager
+#+begin_src emacs-lisp
+  (require 'file-chooser)
+#+end_src
+
+Show "In Folder" requests with Dired
+#+begin_src emacs-lisp
+  (require 'show-in-folder)
+#+end_src
+
 * Email
 
 Use mu4e to manage emails.  Naturally, requires mu4e to already be
@@ -839,6 +850,7 @@ Counts the number of listened albums headings
 #+end_src
 
 ** Remove Spell Checking in Code Blocks
+
 #+begin_src emacs-lisp
   (add-to-list 'ispell-skip-region-alist '("^#\\+BEGIN_SRC" . "#\\+END_SRC"))
   (add-to-list 'ispell-skip-region-alist '("^#\\+BEGIN_EXAMPLE" . "#\\+END_EXAMPLE"))
@@ -846,7 +858,6 @@ Counts the number of listened albums headings
   (add-to-list 'ispell-skip-region-alist '("^#\\+begin_example" . "#\\+end_example"))
   (add-to-list 'ispell-skip-region-alist '("^#\\+" . "\n"))
   (add-to-list 'ispell-skip-region-alist '("~" . "~"))
-  (add-to-list 'ispell-skip-region-alist '("/" . "/"))
   (add-to-list 'ispell-skip-region-alist '("{{{" . "}}}"))
   (add-to-list 'ispell-skip-region-alist '("<<" . ">>"))
 #+end_src

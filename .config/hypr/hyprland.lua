@@ -336,6 +336,13 @@ hl.config({
     -- windowrulev2 = noanim, class:(Emacs), title:(Helm)
 })
 
+hl.window_rule({
+  match  = { title = "^File chooser$" },
+  float  = true,
+  center = true,
+  size   = { "monitor_w*0.5", "monitor_h*0.6" },
+})
+
 hl.on("hyprland.start", function()
     hl.exec_cmd("wpaperd")
     hl.exec_cmd("waybar")
